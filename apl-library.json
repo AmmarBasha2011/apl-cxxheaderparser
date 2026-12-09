@@ -1,20 +1,20 @@
 {
-  "name": "cxxheaderparser",
-  "package": "cxxheaderparser",
-  "version": "1.0.0",
-  "title": "مكتبة cxxheaderparser — مكتبة cxxheaderparser للغة APL للغة APL",
-  "description": "مكتبة cxxheaderparser للغة APL. كلمات عربية للغة APL تلف حزمة cxxheaderparser.",
-  "entry": "cxxheaderparser_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cxxheaderparser"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cxxheaderparser"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cxxheaderparser"
+ "name": "cxxheaderparser",
+ "package": "cxxheaderparser",
+ "version": "1.0.0",
+ "title": "مكتبة cxxheaderparser للغة APL",
+ "description": "مكتبة cxxheaderparser للغة APL. كلمات عربية للغة APL تلف حزمة cxxheaderparser.",
+ "entry": "cxxheaderparser_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cxxheaderparser"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cxxheaderparser"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cxxheaderparser"
 }
